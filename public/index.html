@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SolScout — AI Market Scout for Solana</title>
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔭</text></svg>" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">🔭</span>
+    <div>
+      <h1>SolScout</h1>
+      <p class="tagline">The Solana market, explained simply.</p>
+    </div>
+  </div>
+  <div class="status">
+    <span id="cluster-dot" class="dot"></span>
+    <span id="cluster-status">connecting…</span>
+    <button id="refresh-btn" type="button">↻ Refresh</button>
+  </div>
+</header>
+
+<main>
+  <!-- Scout Brief -->
+  <section class="card brief">
+    <div class="card-head">
+      <h2>📋 Today's Scout Brief</h2>
+      <span id="brief-meta" class="meta"></span>
+    </div>
+    <p id="brief-headline" class="headline">Scouting the market…</p>
+    <ul id="brief-lines" class="brief-lines"></ul>
+  </section>
+
+  <!-- Alerts -->
+  <section class="card">
+    <div class="card-head">
+      <h2>🚨 Alerts</h2>
+      <span class="meta">Big moves &amp; volume spikes, spotted automatically</span>
+    </div>
+    <div id="alerts" class="alerts"><p class="muted">Watching for moves…</p></div>
+  </section>
+
+  <!-- Movers -->
+  <section class="movers-grid">
+    <div class="card">
+      <div class="card-head"><h2>🚀 Top Gainers (24h)</h2></div>
+      <div id="gainers"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2>📉 Top Losers (24h)</h2></div>
+      <div id="losers"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2>💧 Most Traded</h2></div>
+      <div id="by-volume"></div>
+    </div>
+  </section>
+
+  <!-- Wallet lookup -->
+  <section class="card">
+    <div class="card-head">
+      <h2>👛 Wallet Lookup</h2>
+      <span class="meta">Read-only, straight from the Solana blockchain</span>
+    </div>
+    <form id="wallet-form" class="lookup-form">
+      <input id="wallet-input" type="text" placeholder="Paste any Solana wallet address…" autocomplete="off" spellcheck="false" />
+      <select id="wallet-network">
+        <option value="mainnet">Mainnet</option>
+        <option value="devnet">Devnet</option>
+      </select>
+      <button type="submit">Look up</button>
+    </form>
+    <div id="wallet-result"></div>
+  </section>
+
+  <!-- Markets table -->
+  <section class="card">
+    <div class="card-head">
+      <h2>🌐 Solana Ecosystem Markets</h2>
+      <span id="markets-meta" class="meta"></span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>#</th><th>Token</th><th>Price</th><th>24h %</th><th>24h Volume</th><th>Market Cap</th><th>Scout says</th></tr>
+        </thead>
+        <tbody id="markets-body"><tr><td colspan="7" class="muted">Loading live data from CoinGecko…</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <p>Data: <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko API</a> · On-chain: Solana public RPC · Built for the CoinGecko API Hackathon on Solana (Long Tail, Superteam Earn). Not financial advice.</p>
+  </footer>
+</main>
+
+<!-- Explain modal -->
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <button id="modal-close" class="modal-close" type="button">✕</button>
+    <h3 id="modal-title"></h3>
+    <p id="modal-body"></p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
