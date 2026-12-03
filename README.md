@@ -97,8 +97,8 @@ Optional configuration (copy `.env.example` to `.env`):
 
 | | |
 |---|---|
-| ![Scout Brief](docs/screenshot-brief.png) _placeholder — Scout Brief & alerts_ | ![Markets](docs/screenshot-markets.png) _placeholder — markets table & movers_ |
-| ![Wallet Lookup](docs/screenshot-wallet.png) _placeholder — on-chain wallet lookup_ | ![Explain](docs/screenshot-explain.png) _placeholder — "Scout says" token explanation_ |
+| ![Scout Brief](docs/screenshot-brief.png) _Today's Scout Brief, alerts & top movers_ | ![Markets](docs/screenshot-markets.png) _Live Solana ecosystem markets table_ |
+| ![Wallet Lookup](docs/screenshot-wallet.png) _Read-only on-chain wallet lookup_ | |
 
 ## Roadmap
 
