@@ -10,6 +10,8 @@ should I care?"* in about ten seconds, without reading a single chart.
 
 Built for the **Long Tail — CoinGecko API Hackathon on Solana** (Superteam Earn).
 
+Built during the Long Tail hackathon window (1–15 December 2026).
+
 > 🎥 **Demo video:** _link to be added at submission (≤ 3 min)_
 >
 > 🌐 **Live demo:** _link to be added at submission_
@@ -26,7 +28,7 @@ Built for the **Long Tail — CoinGecko API Hackathon on Solana** (Superteam Ear
 | 👛 **Wallet Lookup** | Paste any Solana address to see its live SOL balance and recent on-chain activity (mainnet or devnet) — read directly from the blockchain, no wallet connection needed. |
 | 🌐 **Markets Table** | The top 50 Solana-ecosystem tokens by market cap with live price, 24h change, volume and market cap. |
 
-## Role of the CoinGecko API
+## How the CoinGecko API is used
 
 CoinGecko is SolScout's market-data backbone. Everything market-related in
 the app comes from the CoinGecko API:
